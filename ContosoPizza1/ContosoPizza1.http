@@ -1,0 +1,16 @@
+@ContosoPizza1_HostAddress = http://localhost:5062
+
+GET {{ContosoPizza1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{ContosoPizza_HostAddress}}/pizza/
+Content-Type: application/json
+
+{
+    "name": "Hawaii",
+    "isGlutenFree": false
+}
+
+###
